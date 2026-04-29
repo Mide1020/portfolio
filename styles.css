@@ -83,8 +83,14 @@ nav {
   justify-content: space-between;
   padding: 1.25rem 3rem;
   border-bottom: 1px solid var(--border);
-  background: rgba(10, 12, 15, 0.85);
+  background: transparent;
+  transition: background 0.3s, padding 0.3s;
+}
+
+nav.scrolled {
+  background: rgba(10, 12, 15, 0.8);
   backdrop-filter: blur(16px);
+  padding: 0.8rem 3rem;
 }
 
 .nav-logo {
@@ -115,6 +121,62 @@ nav {
 
 .nav-links a:hover {
   color: var(--accent);
+}
+
+/* === MOBILE MENU TOGGLE === */
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 6px;
+  cursor: none;
+  z-index: 101;
+}
+
+.menu-toggle span {
+  display: block;
+  width: 28px;
+  height: 2px;
+  background: var(--text);
+  transition: all 0.3s;
+}
+
+.menu-toggle.active span:nth-child(1) {
+  transform: translateY(8px) rotate(45deg);
+}
+.menu-toggle.active span:nth-child(2) {
+  opacity: 0;
+}
+.menu-toggle.active span:nth-child(3) {
+  transform: translateY(-8px) rotate(-45deg);
+}
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: flex;
+  }
+
+  .nav-links {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 80%;
+    height: 100vh;
+    background: var(--bg2);
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    transition: right 0.4s ease;
+    border-left: 1px solid var(--border);
+  }
+
+  .nav-links.active {
+    right: 0;
+  }
+
+  .nav-links a {
+    font-size: 1.2rem;
+  }
 }
 
 /* === HERO === */
@@ -318,6 +380,16 @@ nav {
   background: var(--accent);
   vertical-align: middle;
   animation: blink 1s step-end infinite;
+}
+
+#terminalInput {
+  outline: none;
+  min-width: 2px;
+  display: inline-block;
+}
+
+#terminalInput:focus + .t-cursor {
+  display: none;
 }
 
 @keyframes blink {
