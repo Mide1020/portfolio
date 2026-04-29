@@ -105,10 +105,11 @@ navLinks.querySelectorAll('a').forEach(link => {
    to change what gets typed in the hero.
 ────────────────────────────────────────── */
 const words = [
-  'Backend Developer.',
+  'Python Developer.',
+  'JavaScript Enthusiast.',
   'API Architect.',
-  'Python Engineer.',
-  'Open to Freelance.',
+  'SQL & Database Expert.',
+  'Backend Specialist.',
 ];
 
 let wordIndex    = 0;  // which word we're on
