@@ -201,11 +201,14 @@ function handleCommand(cmd) {
 
   switch (cmd) {
     case 'help':
-      response = 'Available: ls, whoami, clear, contact, projects';
+      response = 'Available: ls, whoami, clear, contact, projects, experience';
       break;
     case 'ls':
     case 'projects':
       response = 'Pizza Delivery, Course Platform, Auth API, ShopManager';
+      break;
+    case 'experience':
+      response = 'Software Developer Intern (Gao System Inc. 2023), Junior Software Developer (Micro 1 2024), Freelance (2024-Present)';
       break;
     case 'whoami':
       response = 'Ayomide Akinrefon — Backend Developer';

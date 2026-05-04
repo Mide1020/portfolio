@@ -676,6 +676,107 @@ section {
   height: 14px;
 }
 
+/* === EXPERIENCE SECTION === */
+.experience-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  max-width: 800px;
+  position: relative;
+  padding-left: 2rem;
+}
+
+.experience-container::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--border);
+}
+
+.experience-item {
+  position: relative;
+  transition: all 0.3s;
+}
+
+.exp-dot {
+  position: absolute;
+  left: -2.05rem;
+  top: 0.5rem;
+  width: 10px;
+  height: 10px;
+  background: var(--bg);
+  border: 2px solid var(--accent);
+  border-radius: 50%;
+  z-index: 2;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.experience-item:hover .exp-dot {
+  transform: scale(1.4);
+  background: var(--accent);
+  box-shadow: 0 0 15px var(--accent);
+}
+
+.exp-content {
+  background: var(--card);
+  border: 1px solid var(--border);
+  padding: 2rem;
+  border-radius: 12px;
+  transition: all 0.3s;
+}
+
+.experience-item:hover .exp-content {
+  border-color: rgba(0, 229, 160, 0.2);
+  transform: translateX(10px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.exp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.exp-role {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.exp-date {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  color: var(--accent);
+  background: rgba(0, 229, 160, 0.1);
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+}
+
+.exp-company {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 1.25rem;
+}
+
+.exp-desc {
+  font-size: 0.95rem;
+  color: #94a3b8;
+  line-height: 1.6;
+}
+
+.exp-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
 /* === ABOUT SECTION === */
 .about-section {
   background: var(--bg2);
