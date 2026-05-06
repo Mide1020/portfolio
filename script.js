@@ -208,7 +208,7 @@ function handleCommand(cmd) {
       response = 'Pizza Delivery, Course Platform, Auth API, ShopManager';
       break;
     case 'experience':
-      response = 'Software Developer Intern (Gao System Inc. 2023), Junior Software Developer (Micro 1 2024), Freelance (2024-Present)';
+      response = 'Software Developer Intern (Gao System Inc. 2024), Junior Software Developer (Micro 1 2024), Freelance (2024-Present)';
       break;
     case 'whoami':
       response = 'Ayomide Akinrefon — Backend Developer';
